@@ -1,0 +1,432 @@
+[
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Menu promo",
+        "Nama Menu": "Deluxe Katsu Rice Buldak",
+        "Deskripsi Menu": "Nasi Pulen, Chicken Katsu + Saus Buldak + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "54.000",
+        "Harga Setelah Promo": "32.400",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Menu promo",
+        "Nama Menu": "Deluxe Katsu Rice Blackpaper",
+        "Deskripsi Menu": "Nasi Pulen, Chicken Katsu + Saus Blackpepper + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "54.000",
+        "Harga Setelah Promo": "32.400",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Menu promo",
+        "Nama Menu": "Chicken Katsu Curry Rice",
+        "Deskripsi Menu": "Chicken katsu dengan saus kari Jepang yang kaya rasa",
+        "Harga Sebelum Promo": "54.000",
+        "Harga Setelah Promo": "32.400",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Menu promo",
+        "Nama Menu": "Paket Buldak Duo (2 Deluxe Katsu Rice Buldak)",
+        "Deskripsi Menu": "Dua porsi Deluxe Katsu Buldak, pedas nikmat yang pas untuk pecinta sensasi panas maksimal.",
+        "Harga Sebelum Promo": "108.000",
+        "Harga Setelah Promo": "64.800",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Menu promo",
+        "Nama Menu": "Paket Buldak Mix (Deluxe Katsu Rice Buldak + Deluxe Katsu Rice Blackpaper)",
+        "Deskripsi Menu": "Kombinasi Buldak dan Blackpepper, perpaduan pedas dan lada yang gurih dan memuaskan.",
+        "Harga Sebelum Promo": "108.000",
+        "Harga Setelah Promo": "64.800",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Menu promo",
+        "Nama Menu": "Paket Buldak Puas (2 Deluxe Katsu Rice Buldak + Deluxe Katsu Rice BBQ)",
+        "Deskripsi Menu": "Dua Buldak plus BBQ, tiga rasa favorit dalam paket lengkap untuk makan puas.",
+        "Harga Sebelum Promo": "162.000",
+        "Harga Setelah Promo": "97.200",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Menu promo",
+        "Nama Menu": "Golden Crispy Katsu",
+        "Deskripsi Menu": "Tanpa Nasi + Chicken Katsu Renyah + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "37.000",
+        "Harga Setelah Promo": "22.200",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Menu promo",
+        "Nama Menu": "Original Katsu Rice",
+        "Deskripsi Menu": "Nasi Pulen + Chicken Katsu Renyah + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "43.000",
+        "Harga Setelah Promo": "25.800",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Untukmu",
+        "Nama Menu": "Original Katsu Rice",
+        "Deskripsi Menu": "Nasi Pulen + Chicken Katsu Renyah + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "43.000",
+        "Harga Setelah Promo": "25.800",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Untukmu",
+        "Nama Menu": "Golden Crispy Katsu",
+        "Deskripsi Menu": "Tanpa Nasi + Chicken Katsu Renyah + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "37.000",
+        "Harga Setelah Promo": "22.200",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Untukmu",
+        "Nama Menu": "Deluxe Katsu Rice Buldak",
+        "Deskripsi Menu": "Nasi Pulen, Chicken Katsu + Saus Buldak + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "54.000",
+        "Harga Setelah Promo": "32.400",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Untukmu",
+        "Nama Menu": "Original Katsu Rice Bumbu Tabur,",
+        "Deskripsi Menu": "Nasi Pulen + Chicken Katsu Renyah + Sayur Segar (Lettuce, Wortel, Kubis) + Saus + Bumbu Tabur",
+        "Harga Sebelum Promo": "28.900",
+        "Harga Setelah Promo": "28.900",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Untukmu",
+        "Nama Menu": "A'la Carte Katsu BBQ",
+        "Deskripsi Menu": "Tanpa Nasi, Chicken Katsu + Saus BBQ + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "27.200",
+        "Harga Setelah Promo": "27.200",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Untukmu",
+        "Nama Menu": "A'la Carte Katsu Blackpepper",
+        "Deskripsi Menu": "Tanpa Nasi, Chicken Katsu + Saus Blackpepper + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "27.200",
+        "Harga Setelah Promo": "27.200",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Untukmu",
+        "Nama Menu": "A'la Carte Katsu Teriyaki",
+        "Deskripsi Menu": "Tanpa Nasi, Chicken Katsu + Saus Teriyaki + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "27.200",
+        "Harga Setelah Promo": "27.200",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Untukmu",
+        "Nama Menu": "Telur Dadar",
+        "Deskripsi Menu": "Telur dadar lembut yang pas untuk melengkapi hidangan Anda.",
+        "Harga Sebelum Promo": "8.000",
+        "Harga Setelah Promo": "8.000",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Menu Favorit Resto",
+        "Nama Menu": "Deluxe Katsu Rice Buldak",
+        "Deskripsi Menu": "Nasi Pulen, Chicken Katsu + Saus Buldak + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "54.000",
+        "Harga Setelah Promo": "32.400",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Menu Favorit Resto",
+        "Nama Menu": "Deluxe Katsu Rice Blackpaper",
+        "Deskripsi Menu": "Nasi Pulen, Chicken Katsu + Saus Blackpepper + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "54.000",
+        "Harga Setelah Promo": "32.400",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Menu Favorit Resto",
+        "Nama Menu": "Chicken Katsu Curry Rice",
+        "Deskripsi Menu": "Chicken katsu dengan saus kari Jepang yang kaya rasa",
+        "Harga Sebelum Promo": "54.000",
+        "Harga Setelah Promo": "32.400",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Paket Buldak Katsu!",
+        "Nama Menu": "Paket Buldak Duo (2 Deluxe Katsu Rice Buldak)",
+        "Deskripsi Menu": "Dua porsi Deluxe Katsu Buldak, pedas nikmat yang pas untuk pecinta sensasi panas maksimal.",
+        "Harga Sebelum Promo": "108.000",
+        "Harga Setelah Promo": "64.800",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Paket Buldak Katsu!",
+        "Nama Menu": "Paket Buldak Mix (Deluxe Katsu Rice Buldak + Deluxe Katsu Rice Blackpaper)",
+        "Deskripsi Menu": "Kombinasi Buldak dan Blackpepper, perpaduan pedas dan lada yang gurih dan memuaskan.",
+        "Harga Sebelum Promo": "108.000",
+        "Harga Setelah Promo": "64.800",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Paket Buldak Katsu!",
+        "Nama Menu": "Paket Buldak Puas (2 Deluxe Katsu Rice Buldak + Deluxe Katsu Rice BBQ)",
+        "Deskripsi Menu": "Dua Buldak plus BBQ, tiga rasa favorit dalam paket lengkap untuk makan puas.",
+        "Harga Sebelum Promo": "162.000",
+        "Harga Setelah Promo": "97.200",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Tak Kenal Maka Tak Sayang",
+        "Nama Menu": "Biar Gak Kelewatan Info Penting!",
+        "Deskripsi Menu": "Mau tau rekomendasi kuliner lokal yang anti zonk? Follow @lokarasa_official di Instagram dan TikTok ya, buat dapetin info menu, promo, & konten seru lainnya!",
+        "Harga Sebelum Promo": "1.123.123",
+        "Harga Setelah Promo": "1.123.123",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Tak Kenal Maka Tak Sayang",
+        "Nama Menu": "Selalu Ada Dimanapun",
+        "Deskripsi Menu": "Lebih dari 100 outlet, lebih dari 100 pilihan kuliner seru! Tiap cabang punya menu uniknya sendiri. Yuk explore satu per satu, siapa tau nemu kuliner favorit baru!",
+        "Harga Sebelum Promo": "1.123.123",
+        "Harga Setelah Promo": "1.123.123",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Signature Katsu",
+        "Nama Menu": "Golden Crispy Katsu",
+        "Deskripsi Menu": "Tanpa Nasi + Chicken Katsu Renyah + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "37.000",
+        "Harga Setelah Promo": "22.200",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Signature Katsu",
+        "Nama Menu": "Original Katsu Rice",
+        "Deskripsi Menu": "Nasi Pulen + Chicken Katsu Renyah + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "43.000",
+        "Harga Setelah Promo": "25.800",
+        "Nilai Promo": "-40%",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Katsu Flavor Shake",
+        "Nama Menu": "Golden Crispy Katsu Bumbu Tabur,",
+        "Deskripsi Menu": "Tanpa Nasi + Chicken Katsu Renyah + Sayur Segar (Lettuce, Wortel, Kubis) + Saus + Bumbu Tabur",
+        "Harga Sebelum Promo": "25.500",
+        "Harga Setelah Promo": "25.500",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Katsu Flavor Shake",
+        "Nama Menu": "A’la Carte Katsu Bumbu Tabur,",
+        "Deskripsi Menu": "Tanpa Nasi + Chicken Katsu + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) +  Saus + Bumbu Tabur",
+        "Harga Sebelum Promo": "27.200",
+        "Harga Setelah Promo": "27.200",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Katsu Flavor Shake",
+        "Nama Menu": "Original Katsu Rice Bumbu Tabur,",
+        "Deskripsi Menu": "Nasi Pulen + Chicken Katsu Renyah + Sayur Segar (Lettuce, Wortel, Kubis) + Saus + Bumbu Tabur",
+        "Harga Sebelum Promo": "28.900",
+        "Harga Setelah Promo": "28.900",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Katsu Flavor Shake",
+        "Nama Menu": "Deluxe Katsu Rice Bumbu Tabur,",
+        "Deskripsi Menu": "Nasi Pulen, Chicken Katsu + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus + Bumbu Tabur",
+        "Harga Sebelum Promo": "30.600",
+        "Harga Setelah Promo": "30.600",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Deluxe Katsu",
+        "Nama Menu": "Deluxe Katsu Rice BBQ",
+        "Deskripsi Menu": "Nasi Pulen, Chicken Katsu + Saus BBQ + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "32.300",
+        "Harga Setelah Promo": "32.300",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Deluxe Katsu",
+        "Nama Menu": "Deluxe Katsu Rice Teriyaki",
+        "Deskripsi Menu": "Nasi Pulen, Chicken Katsu + Saus Teriyaki + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "32.300",
+        "Harga Setelah Promo": "32.300",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Deluxe Katsu A'la Carte",
+        "Nama Menu": "A'la Carte Katsu BBQ",
+        "Deskripsi Menu": "Tanpa Nasi, Chicken Katsu + Saus BBQ + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "27.200",
+        "Harga Setelah Promo": "27.200",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Deluxe Katsu A'la Carte",
+        "Nama Menu": "A'la Carte Katsu Teriyaki",
+        "Deskripsi Menu": "Tanpa Nasi, Chicken Katsu + Saus Teriyaki + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "27.200",
+        "Harga Setelah Promo": "27.200",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Deluxe Katsu A'la Carte",
+        "Nama Menu": "A'la Carte Katsu Blackpepper",
+        "Deskripsi Menu": "Tanpa Nasi, Chicken Katsu + Saus Blackpepper + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "27.200",
+        "Harga Setelah Promo": "27.200",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Deluxe Katsu A'la Carte",
+        "Nama Menu": "A'la Carte Katsu Buldak",
+        "Deskripsi Menu": "Tanpa Nasi, Chicken Katsu + Saus Buldak + Scramble Egg + Sayur Segar (Lettuce, Wortel, Kubis) + Saus (Sambal, Tomat, Mayo)",
+        "Harga Sebelum Promo": "27.200",
+        "Harga Setelah Promo": "27.200",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Extra Egg",
+        "Nama Menu": "Telur Mata Sapi",
+        "Deskripsi Menu": "Telur mata sapi sempurna dengan kuning telur yang meleleh.",
+        "Harga Sebelum Promo": "8.000",
+        "Harga Setelah Promo": "8.000",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Extra Egg",
+        "Nama Menu": "Telur Dadar",
+        "Deskripsi Menu": "Telur dadar lembut yang pas untuk melengkapi hidangan Anda.",
+        "Harga Sebelum Promo": "8.000",
+        "Harga Setelah Promo": "8.000",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Extra Rice",
+        "Nama Menu": "Nasi Putih Pulen",
+        "Deskripsi Menu": "Nasi pulen yang sempurna, pas untuk melengkapi hidangan katsu.",
+        "Harga Sebelum Promo": "6.400",
+        "Harga Setelah Promo": "6.400",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Extra Sauce",
+        "Nama Menu": "Saos BBQ",
+        "Deskripsi Menu": "Saus BBQ manis dan gurih yang melengkapi setiap hidangan.",
+        "Harga Sebelum Promo": "4.800",
+        "Harga Setelah Promo": "4.800",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Extra Sauce",
+        "Nama Menu": "Saos Buldak",
+        "Deskripsi Menu": "Saus pedas buldak dengan rasa menggugah selera.",
+        "Harga Sebelum Promo": "4.800",
+        "Harga Setelah Promo": "4.800",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Extra Sauce",
+        "Nama Menu": "Saos Blackpepper",
+        "Deskripsi Menu": "Saus blackpepper yang pedas dengan rasa berani.",
+        "Harga Sebelum Promo": "4.800",
+        "Harga Setelah Promo": "4.800",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    },
+    {
+        "Nama Outlet": "Ayam Katsu Katsunami, Lokarasa - Citraland",
+        "Nama Kategori": "Extra Sauce",
+        "Nama Menu": "Saos Teriyaki",
+        "Deskripsi Menu": "Saus teriyaki yang manis dan gurih, sempurna untuk katsu.",
+        "Harga Sebelum Promo": "4.800",
+        "Harga Setelah Promo": "4.800",
+        "Nilai Promo": "No Promo",
+        "Status Ketersediaan": "Ready"
+    }
+]
